@@ -1,0 +1,19 @@
+# Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Proprietary tickers (watchlists) and generated outputs
+*.xlsx
+*.csv
+output/*.xlsx
+
+# Editor / IDE
+.vscode/
+.claude/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
